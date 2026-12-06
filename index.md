@@ -60,8 +60,6 @@ new game styleの作品群についてのガイドラインを作成しました
 
 [Privacy Policy](privacy_policy.md)
 
-## 
-
 ## 各種リンク
 - [YouTube](https://www.youtube.com/@new-game-style)
 - [note](https://note.com/5mingame2)
