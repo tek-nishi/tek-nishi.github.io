@@ -22,7 +22,7 @@ iPhone/iPad向けアプリをいくつかリリースしました！
 
 領地に見立てたパネルを上手に置いて、得点を競いましょう。道を繋いで、森を広げて、教会を建てて...目指せ世界一!!
 
-[![パズル＆モナーク](images/Badge.svg)]()
+[![パズル＆モナーク](images/Badge.svg)](https://apps.apple.com/jp/app/puzzle-monarch/id1397142472?itscg=30200&itsct=apps_box_link&mttnsubad=1397142472)
 
 ## 配信中の電子書籍
 
